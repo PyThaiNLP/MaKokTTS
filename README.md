@@ -1,6 +1,9 @@
-# Qwen3-Thai-Em
+# MaKokTTS (มะกอก TTS) v1
 
 Open-source **Thai Text-to-Speech (TTS)** with **inline mid-sentence emotion control** and **true zero-shot voice cloning**, built by fine-tuning [`Qwen/Qwen3-TTS-12Hz-0.6B-Base`](https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base) (**Apache 2.0**) on a verified multi-actor emotional Thai studio dataset.
+
+- **Pre-trained Model (PyTorch + ONNX):** [`pythainlp/MaKokTTS-v1`](https://huggingface.co/pythainlp/MaKokTTS-v1)
+- **Dataset (76.19h, 43,331 clips):** [`pythainlp/MaKokTTS-v1-dataset`](https://huggingface.co/datasets/pythainlp/MaKokTTS-v1-dataset)
 
 Example prompt:
 ```text
@@ -111,7 +114,7 @@ python3 scripts/04_generate_dataset.py \
 ```bash
 python3 scripts/03_build_refbank.py --out-dir data/thaiser_refbank --n-female 2 --n-male 2
 python3 scripts/04b_download_hf_dataset.py \
-  --hf-repo YOUR_USERNAME/qwen3-thai-em-dataset \
+  --hf-repo pythainlp/MaKokTTS-v1-dataset \
   --output-dir outputs/dataset_v1
 ```
 

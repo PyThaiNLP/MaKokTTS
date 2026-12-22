@@ -6,7 +6,7 @@ regenerating the 76h audio dataset from scratch.
 
 Usage:
   python3 scripts/04b_download_hf_dataset.py \
-    --hf-repo YOUR_USERNAME/qwen3-thai-em-dataset \
+    --hf-repo pythainlp/MaKokTTS-v1-dataset \
     --output-dir outputs/dataset_v1
 """
 
