@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv*/
+.ort_gpu/
+data/
+outputs/
+models/
+logs/
+*.wav
+*.safetensors
+*.pt
+*.pth
+.DS_Store
